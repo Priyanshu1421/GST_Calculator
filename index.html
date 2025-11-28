@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>GST Calulator</h1>
+        <br/>
+
+        <label for="Value">Amount</label>
+        <input type="number" id="Value">
+        <br/><br>
+
+        <div class="box">
+            <label for="">GST :</label>
+            <select id="GST">
+                <option value="0.5" id="GST1">5%</option>
+                <option value="0.12" id="GST2">12%</option>
+                <option value="0.18" id="GST3">18%</option>
+                <option value="0.28" id="GST4">28%</option>
+            </select>
+        </div><br><br>
+        <!-- <button onclick="Total()">Total Amount</button> -->
+        <h1><Span id="Ans"></Span></h1>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
